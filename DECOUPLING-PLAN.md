@@ -1,5 +1,14 @@
 # Decoupling the ScroogeCorp UI from the API
 
+> **Status: not implemented.** This is a plan only. As of 2026-10-01 none of it
+> has been built — `src/lib/api.ts` still hardcodes the relative `/api/...`
+> path, `vite.config.ts` has no `base`, and `ConfigureCors.cs` has no
+> ScroogeCorp origin.
+>
+> **Section 6 is resolved** and can be ignored: the API is already hosted with
+> HTTPS at `https://api.baiganio.io`, on k3s behind a Cloudflare tunnel. The
+> "Azure or Raspberry Pi?" question no longer needs answering.
+
 > Goal: ship the Svelte SPA as a **standalone static artifact** deployed from a
 > GitHub repo (GitHub Pages), talking to the BGAPI backend over a configurable,
 > cross-origin base URL — instead of being wedged inside the .NET monorepo and
